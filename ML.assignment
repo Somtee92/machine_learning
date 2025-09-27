@@ -1,0 +1,40 @@
+Yusuf Sherif Olaoluwa
+23/0924
+IT Group C
+Define a variable.
+A variable in programming is a reserved memory location used to store values that can be changed
+during program execution. In Python, variables are created by assigning a value to a name.
+Using Python variable naming convention give five different examples of
+variables.
+Python variable naming conventions:
+1. Must start with a letter or underscore (_), not a number.
+2. Can contain letters, numbers, and underscores.
+3. Case-sensitive (myVar and myvar are different).
+4. Should not use reserved keywords.
+Examples:
+student_name = 'John'
+age = 20
+_score = 85
+course1 = 'Python'
+is_registered = True
+Explain data types in Python.
+Data types in Python define the kind of value a variable can hold. Common data types include:
+• int – integers (e.g., 10, -5)
+• float – decimal numbers (e.g., 3.14, -0.5)
+• str – strings (e.g., 'Hello')
+• bool – Boolean values (True or False)
+• complex – complex numbers (e.g., 2+3j)
+Explain data structures in Python.
+Data structures are ways of organizing and storing data in Python for efficient use. Common data
+structures include:
+• List – an ordered, mutable collection (e.g., [1, 2, 3])
+• Tuple – an ordered, immutable collection (e.g., (1, 2, 3))
+• Dictionary – stores key-value pairs (e.g., {'name': 'John', 'age': 20})
+• Set – an unordered collection of unique items (e.g., {1, 2, 3})
+Give five different examples of operators and explain.
+Operators are symbols that perform operations on variables and values. Examples:
+1. Arithmetic Operator (+) → 5 + 3 = 8
+2. Comparison Operator (==) → (5 == 3) gives False
+3. Logical Operator (and) → (True and False) gives False
+4. Assignment Operator (=) → x = 10 assigns 10 to x
+5. Membership Operator (in) → 'a' in 'cat' gives True==i
